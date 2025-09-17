@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colegio Nacional de Quindy</title>
+  <!-- Vincular CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Colegio Nacional de Quindy</h1>
+    <p>Año 2025</p>
+  </header>
+
+  <main>
+    <!-- Sección de alumnos -->
+    <section class="formulario">
+      <h2>Agregar Alumno</h2>
+      <input type="text" id="nombreAlumno" placeholder="Nombre">
+      <input type="text" id="cedulaAlumno" placeholder="Cédula">
+      <input type="text" id="cursoAlumno" placeholder="Curso">
+      <select id="turnoAlumno">
+        <option value="Mañana">Mañana</option>
+        <option value="Tarde">Tarde</option>
+        <option value="Noche">Noche</option>
+      </select>
+      <button onclick="agregarAlumno()">Agregar Alumno</button>
+    </section>
+
+    <!-- Sección de docentes -->
+    <section class="formulario">
+      <h2>Agregar Docente</h2>
+      <input type="text" id="nombreDocente" placeholder="Nombre">
+      <input type="text" id="cedulaDocente" placeholder="Cédula">
+      <select id="turnoDocente">
+        <option value="Mañana">Mañana</option>
+        <option value="Tarde">Tarde</option>
+        <option value="Noche">Noche</option>
+      </select>
+      <button onclick="agregarDocente()">Agregar Docente</button>
+    </section>
+
+    <!-- Buscador -->
+    <section class="buscador">
+      <h2>Buscar</h2>
+      <input type="text" id="buscarInput" placeholder="Escribe un nombre..." onkeyup="buscar()">
+    </section>
+
+    <!-- Tabla general -->
+    <section>
+      <h2>Listado General</h2>
+      <table id="tablaGeneral">
+        <thead>
+          <tr>
+            <th>Tipo</th>
+            <th>Nombre</th>
+            <th>Cédula</th>
+            <th>Curso/Turno</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Aquí se agregan las filas dinámicamente -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p><i>© CNQ System</p>
+  </footer>
+
+  <!-- Vincular JS -->
+  <script src="script.js"></script>
+</body>
+</html>
